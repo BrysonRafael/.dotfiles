@@ -10,6 +10,8 @@ Example:
 
 ## Git Worktrees
 
+Create every worktree for a repo under `~/Code` in `~/Code/worktrees/<repo>-<branch>`. Never create one directly in `~/Code` or inside the repo. Replace any `/` in the branch name with `-`. For example, branch `fix/login` in `~/Code/people` goes in `~/Code/worktrees/people-fix-login`.
+
 When creating git worktrees in projects that use devbox, always use the `new_worktree` shell function instead of `git worktree add`. `new_worktree` runs `bundle install` via `direnv exec` immediately after creating the worktree, ensuring gems are compiled against the correct Ruby version.
 
 - Instead of: `git worktree add <path> <branch>`
