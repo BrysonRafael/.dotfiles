@@ -111,7 +111,7 @@
     "sentry@planning-center": false,
     "circleci@planning-center": true,
     "cloud-agent@planning-center": true,
-    "expo@claude-plugins-official": true,
+    "expo@claude-plugins-official": false,
     "claude-md-toolkit@planning-center": true,
     "repro@planning-center": true
   },
