@@ -2,3 +2,5 @@ git:
   diffRenderers:
     - colorArg: always
       command: delta --paging=never
+gui:
+  commitGraphStyle: classic
