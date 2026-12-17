@@ -97,6 +97,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
       }
     ]
   },
@@ -113,7 +122,8 @@
     "cloud-agent@planning-center": true,
     "expo@claude-plugins-official": false,
     "claude-md-toolkit@planning-center": true,
-    "repro@planning-center": true
+    "repro@planning-center": true,
+    "modern-web-guidance@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "chrome-devtools-plugins": {
