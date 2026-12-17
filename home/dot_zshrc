@@ -131,11 +131,11 @@ if which pyenv &>/dev/null; then
   eval "$(pyenv virtualenv-init -)"
 fi
 
+export PATH="$HOME/.local/bin:$PATH"
 eval "$(devbox global shellenv)"
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 
-export PATH="$HOME/.local/bin:$PATH"
 
 # cloud-agent shell completion
 command -v cloud-agent >/dev/null 2>&1 && eval "$(cloud-agent completion print zsh)"
